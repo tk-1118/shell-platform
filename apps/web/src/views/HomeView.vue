@@ -65,8 +65,8 @@
 
 <script setup lang="ts">
 import { ref, onMounted } from 'vue';
-import { formatDate, useToggle } from '@org/shared';
-import { useTheme } from '@org/theme';
+import { formatDate, useToggle } from 'hehe-shared';
+import { useTheme } from 'hehe-theme';
 
 // 共享工具演示
 const currentTime = ref('');

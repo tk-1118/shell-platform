@@ -1,6 +1,6 @@
 {
-  "name": "@org/shell-platform",
-  "private": true,
+  "name": "hehe-shell-platform",
+  "version": "0.0.1",
   "packageManager": "pnpm@9.0.0",
   "scripts": {
     "sync:versions": "node ./scripts/sync-root-overrides.js",
@@ -10,7 +10,7 @@
     "verify:system": "node ./scripts/verify-system.js",
     "dev": "turbo run dev --parallel",
     "build": "turbo run build",
-    "build:libs": "turbo run build:lib --filter=@org/*",
+    "build:libs": "turbo run build:lib --filter=hehe-*",
     "build:apps": "turbo run build --filter=apps/*",
     "prebuild": "pnpm run check:deps"
   },

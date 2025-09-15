@@ -9,10 +9,10 @@
     "types": ["node"],
     "baseUrl": ".",
     "paths": {
-      "@org/auth": ["packages/auth/src/lib/index.ts"],
-      "@org/ui":   ["packages/ui/src/lib/index.ts"],
-      "@org/shared": ["packages/shared/src/index.ts"],
-      "@org/theme": ["packages/theme/src/lib/index.ts"]
+      "hehe-auth": ["packages/auth/src/lib/index.ts"],
+      "hehe-ui":   ["packages/ui/src/lib/index.ts"],
+      "hehe-shared": ["packages/shared/src/index.ts"],
+      "hehe-theme": ["packages/theme/src/lib/index.ts"]
     }
   },
   "include": ["apps","packages","scripts"]

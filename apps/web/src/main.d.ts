@@ -1,1 +1,1 @@
-import "@org/ui/style.css";
+import "hehe-ui/style.css";

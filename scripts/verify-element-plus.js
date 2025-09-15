@@ -3,8 +3,8 @@ const path = require("path");
 
 console.log("🎨 Element Plus 集成验证\n");
 
-// 1. 检查 @org/ui 包配置
-console.log("📦 检查 @org/ui 包配置:");
+// 1. 检查 hehe-ui 包配置
+console.log("📦 检查 hehe-ui 包配置:");
 const uiPkg = JSON.parse(fs.readFileSync("packages/ui/package.json", "utf-8"));
 if (uiPkg.dependencies && uiPkg.dependencies["element-plus"]) {
   console.log(`  ✅ element-plus 在 dependencies: ${uiPkg.dependencies["element-plus"]}`);
@@ -32,9 +32,9 @@ console.log("\n🔧 检查构建产物:");
 const uiDistExists = fs.existsSync("packages/ui/dist/index.es.js");
 if (uiDistExists) {
   const uiDistSize = fs.statSync("packages/ui/dist/index.es.js").size;
-  console.log(`  ✅ @org/ui 构建产物存在: ${(uiDistSize / 1024 / 1024).toFixed(2)} MB`);
+  console.log(`  ✅ hehe-ui 构建产物存在: ${(uiDistSize / 1024 / 1024).toFixed(2)} MB`);
 } else {
-  console.log("  ❌ @org/ui 构建产物不存在");
+  console.log("  ❌ hehe-ui 构建产物不存在");
 }
 
 const webDistExists = fs.existsSync("apps/web/dist/index.html");
@@ -77,7 +77,7 @@ if (styleFile.includes("./theme/element-vars.css")) {
 
 console.log("\n✨ 验证完成！");
 console.log("\n📚 使用方式:");
-console.log("  • 产品子包只需: pnpm add @org/ui");
+console.log("  • 产品子包只需: pnpm add hehe-ui");
 console.log("  • 然后: app.use(OrgUI)");
 console.log("  • 即可使用: <hehe-button>, <hehe-input>, <hehe-card> 等组件");
 console.log("  • 主题色: #3461ff（蓝色系）");
@@ -85,5 +85,5 @@ console.log("  • 命名空间: hehe（避免与其他 Element Plus 实例冲�
 
 console.log("\n🚨 重要提醒:");
 console.log("  • 禁止产品子包直接安装 element-plus");
-console.log("  • 所有 Element Plus 功能通过 @org/ui 统一提供");
+console.log("  • 所有 Element Plus 功能通过 hehe-ui 统一提供");
 console.log("  • 版本管理通过 infra-versions SSOT 集中控制");

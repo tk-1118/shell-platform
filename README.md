@@ -19,25 +19,25 @@ shell-platform/
 
 ## ✨ 核心特性
 
-### 🔐 认证系统 (@org/auth)
+### 🔐 认证系统 (hehe-auth)
 - 统一用户登录、权限管理
 - Vue Router 路由守卫集成
 - 支持多种认证策略
 - 双模式：演示页面 + 库导出
 
-### 🎨 UI 组件库 (@org/ui)
+### 🎨 UI 组件库 (hehe-ui)
 - 基于 Element Plus 的统一组件
 - 响应式设计，支持主题切换
 - 完整的 TypeScript 类型支持
 - 组件演示和文档
 
-### 🛠️ 共享工具库 (@org/shared)
+### 🛠️ 共享工具库 (hehe-shared)
 - 通用工具函数 (时间格式化、防抖等)
 - Vue 3 Composables (useToggle 等)
 - API 错误处理和表单校验
 - 纯逻辑库，无 UI 依赖
 
-### 🌙 主题系统 (@org/theme)
+### 🌙 主题系统 (hehe-theme)
 - 亮色/暗色主题无缝切换
 - CSS 设计令牌 (Design Tokens)
 - Element Plus 主题覆盖
@@ -80,20 +80,20 @@ pnpm run build:libs
 
 ### 启动壳应用
 ```bash
-pnpm --filter @org/web dev
+pnpm --filter hehe-web dev
 # 访问 http://localhost:5173
 ```
 
 ### 演示页面
 ```bash
 # 主题系统演示
-pnpm --filter @org/theme dev     # http://localhost:5183
+pnpm --filter hehe-theme dev     # http://localhost:5183
 
 # UI 组件演示  
-pnpm --filter @org/ui dev        # http://localhost:5182
+pnpm --filter hehe-ui dev        # http://localhost:5182
 
 # 认证系统演示
-pnpm --filter @org/auth dev      # http://localhost:5181
+pnpm --filter hehe-auth dev      # http://localhost:5181
 ```
 
 ## 📦 包管理
@@ -170,10 +170,10 @@ node scripts/verify-system.js
 ```json
 {
   "paths": {
-    "@org/auth": ["packages/auth/src/lib/index.ts"],
-    "@org/ui": ["packages/ui/src/lib/index.ts"],
-    "@org/shared": ["packages/shared/src/index.ts"],
-    "@org/theme": ["packages/theme/src/lib/index.ts"]
+    "hehe-auth": ["packages/auth/src/lib/index.ts"],
+    "hehe-ui": ["packages/ui/src/lib/index.ts"],
+    "hehe-shared": ["packages/shared/src/index.ts"],
+    "hehe-theme": ["packages/theme/src/lib/index.ts"]
   }
 }
 ```
@@ -196,7 +196,7 @@ node scripts/verify-system.js
 pnpm run build:libs
 
 # 2. 构建壳应用
-pnpm --filter @org/web build
+pnpm --filter hehe-web build
 
 # 3. 部署 apps/web/dist 目录
 ```

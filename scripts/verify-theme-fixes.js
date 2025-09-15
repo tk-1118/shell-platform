@@ -3,7 +3,7 @@ const fs = require("fs");
 console.log("🎨 主题修复验证\n");
 
 // 1. 检查 UI 包的主题变量
-console.log("📦 检查 @org/ui 主题变量:");
+console.log("📦 检查 hehe-ui 主题变量:");
 const elementVars = fs.readFileSync("packages/ui/src/lib/theme/element-vars.css", "utf-8");
 
 if (elementVars.includes("--el-color-primary: #3461ff !important")) {
@@ -79,17 +79,17 @@ console.log("\n🔧 检查构建产物:");
 const uiDistExists = fs.existsSync("packages/ui/dist/ui.css");
 if (uiDistExists) {
   const uiDistSize = fs.statSync("packages/ui/dist/ui.css").size;
-  console.log(`  ✅ @org/ui CSS 构建产物: ${(uiDistSize / 1024).toFixed(2)} KB`);
+  console.log(`  ✅ hehe-ui CSS 构建产物: ${(uiDistSize / 1024).toFixed(2)} KB`);
 } else {
-  console.log("  ❌ @org/ui CSS 构建产物不存在");
+  console.log("  ❌ hehe-ui CSS 构建产物不存在");
 }
 
 const themeDistExists = fs.existsSync("packages/theme/dist/theme.css");
 if (themeDistExists) {
   const themeDistSize = fs.statSync("packages/theme/dist/theme.css").size;
-  console.log(`  ✅ @org/theme CSS 构建产物: ${(themeDistSize / 1024).toFixed(2)} KB`);
+  console.log(`  ✅ hehe-theme CSS 构建产物: ${(themeDistSize / 1024).toFixed(2)} KB`);
 } else {
-  console.log("  ❌ @org/theme CSS 构建产物不存在");
+  console.log("  ❌ hehe-theme CSS 构建产物不存在");
 }
 
 console.log("\n✨ 验证完成！");

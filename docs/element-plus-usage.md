@@ -2,15 +2,15 @@
 
 ## 🎯 概述
 
-Element Plus 已完全集成到 `@org/ui` 中，使用 `#3461ff` 作为主题色，`hehe` 作为命名空间。
+Element Plus 已完全集成到 `hehe-ui` 中，使用 `#3461ff` 作为主题色，`hehe` 作为命名空间。
 
 ## 🚀 快速开始
 
 ### 1. 安装依赖
 
 ```bash
-# ✅ 正确方式 - 只需安装 @org/ui
-pnpm add @org/ui
+# ✅ 正确方式 - 只需安装 hehe-ui
+pnpm add hehe-ui
 
 # ❌ 错误方式 - 禁止直接安装
 pnpm add element-plus
@@ -22,7 +22,7 @@ pnpm add element-plus
 // main.ts
 import { createApp } from 'vue'
 import App from './App.vue'
-import OrgUI from '@org/ui'
+import OrgUI from 'hehe-ui'
 
 const app = createApp(App)
 app.use(OrgUI) // 自动安装 Element Plus + 自定义组件
@@ -57,7 +57,7 @@ app.mount('#app')
 
 <script setup lang="ts">
 import { ref } from 'vue'
-import { XButton } from '@org/ui'
+import { XButton } from 'hehe-ui'
 
 const value = ref('')
 </script>
@@ -121,7 +121,7 @@ const value = ref('')
 
 ```typescript
 // 如果需要自定义配置
-import { installElementPlus } from '@org/ui'
+import { installElementPlus } from 'hehe-ui'
 
 app.use(installElementPlus, {
   size: 'small',        // 全局尺寸
@@ -137,7 +137,7 @@ import {
   ElInput, 
   ElCard,
   ElMessage 
-} from '@org/ui'
+} from 'hehe-ui'
 
 // 在组件中使用
 ElMessage.success('操作成功！')
@@ -162,7 +162,7 @@ ElMessage.success('操作成功！')
 ### 禁用依赖
 - ❌ 禁止产品子包直接安装 `element-plus`
 - ❌ 禁止产品子包安装其他 UI 库（如 `ant-design-vue`）
-- ✅ 统一使用 `@org/ui` 提供的组件
+- ✅ 统一使用 `hehe-ui` 提供的组件
 
 ### 版本管理
 - Element Plus 版本由 `infra-versions` SSOT 统一管控
@@ -183,7 +183,7 @@ ElMessage.success('操作成功！')
 ```typescript
 // 动态导入大型组件
 const HeavyComponent = defineAsyncComponent(() => 
-  import('@org/ui').then(m => m.ElTable)
+  import('hehe-ui').then(m => m.ElTable)
 )
 ```
 

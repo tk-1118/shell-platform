@@ -4,7 +4,7 @@ const path = require("path");
 console.log("🚀 壳应用平台完整性验证\n");
 
 // 1. 检查基础包结构
-const packages = ["@org/auth", "@org/ui", "@org/shared", "@org/theme"];
+const packages = ["hehe-auth", "hehe-ui", "hehe-shared", "hehe-theme"];
 console.log("📦 检查基础包结构:");
 packages.forEach(pkg => {
   const pkgPath = path.join("packages", pkg.split("/")[1], "package.json");
@@ -49,7 +49,7 @@ const expectedPaths = packages.reduce((acc, pkg) => {
 
 if (JSON.stringify(tsconfig.compilerOptions.paths) === JSON.stringify({
   ...expectedPaths,
-  "@org/shared": ["packages/shared/src/index.ts"]
+  "hehe-shared": ["packages/shared/src/index.ts"]
 })) {
   console.log("  ✅ 路径映射配置正确");
 } else {
@@ -75,8 +75,8 @@ console.log("\n✨ 验证完成！壳应用平台已就绪。");
 console.log("\n📚 使用指南:");
 console.log("  • 开发模式: pnpm run dev");
 console.log("  • 构建子包: pnpm run build:libs");
-console.log("  • 构建壳应用: pnpm --filter @org/web build");
+console.log("  • 构建壳应用: pnpm --filter hehe-web build");
 console.log("  • 版本升级: 修改 infra-versions/versions.json → pnpm run sync:versions");
-console.log("  • 主题演示: pnpm --filter @org/theme dev (端口 5183)");
-console.log("  • UI 演示: pnpm --filter @org/ui dev (端口 5182)");
-console.log("  • Auth 演示: pnpm --filter @org/auth dev (端口 5181)");
+console.log("  • 主题演示: pnpm --filter hehe-theme dev (端口 5183)");
+console.log("  • UI 演示: pnpm --filter hehe-ui dev (端口 5182)");
+console.log("  • Auth 演示: pnpm --filter hehe-auth dev (端口 5181)");

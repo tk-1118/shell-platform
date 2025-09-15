@@ -7,16 +7,16 @@ const app = createApp(App);
 app.use(createPinia());
 app.use(router);
 
-// 启用 @org/ui（已内置 Element Plus）：
-import OrgUI from "@org/ui";
+// 启用 hehe-ui（已内置 Element Plus）：
+import OrgUI from "hehe-ui";
 app.use(OrgUI);
-import { provideAuth, installAuthGuard, createPlatformAuth } from "@org/auth";
+import { provideAuth, installAuthGuard, createPlatformAuth } from "hehe-auth";
 provideAuth(app, createPlatformAuth());
 installAuthGuard(router);
 
-// 启用 @org/shared、@org/theme：
-import { formatDate } from "@org/shared";
-import { applyInitialTheme, toggleTheme } from "@org/theme";
+// 启用 hehe-shared、hehe-theme：
+import { formatDate } from "hehe-shared";
+import { applyInitialTheme, toggleTheme } from "hehe-theme";
 
 // 应用初始主题
 applyInitialTheme();

@@ -33,9 +33,9 @@ packageFiles.forEach(pkgFile => {
   
   banned.forEach(bannedDep => {
     if (allDeps[bannedDep]) {
-      // 特殊例外：@org/ui 和 @org/theme 可以使用 element-plus
+      // 特殊例外：hehe-ui 和 hehe-theme 可以使用 element-plus
       if (bannedDep === "element-plus" && 
-          (pkgName === "@org/ui" || pkgName === "@org/theme")) {
+          (pkgName === "hehe-ui" || pkgName === "hehe-theme")) {
         console.log(`  ✅ ${pkgName} 允许使用 ${bannedDep}`);
         return;
       }
@@ -63,7 +63,7 @@ if (violations.length === 0) {
   violations.forEach(v => {
     if (v.dependency === "element-plus") {
       console.log(`  • 移除 ${v.package} 中的 element-plus 依赖`);
-      console.log(`  • 改为使用 @org/ui（已内置 Element Plus）`);
+      console.log(`  • 改为使用 hehe-ui（已内置 Element Plus）`);
     } else {
       console.log(`  • 移除 ${v.package} 中的 ${v.dependency} 依赖`);
     }
@@ -74,7 +74,7 @@ if (violations.length === 0) {
 
 console.log("\n📚 Element Plus 使用指南:");
 console.log("  • ❌ 禁止: pnpm add element-plus");
-console.log("  • ✅ 正确: pnpm add @org/ui");
+console.log("  • ✅ 正确: pnpm add hehe-ui");
 console.log("  • 使用: <hehe-button>, <hehe-input>, <hehe-card>");
 console.log("  • 主题: #3461ff 蓝色系");
 console.log("  • 命名空间: hehe");
