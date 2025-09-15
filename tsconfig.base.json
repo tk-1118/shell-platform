@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2022",
+    "strict": true,
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@org/auth": ["packages/auth/src/lib/index.ts"],
+      "@org/ui":   ["packages/ui/src/lib/index.ts"],
+      "@org/shared": ["packages/shared/src/index.ts"],
+      "@org/theme": ["packages/theme/src/lib/index.ts"]
+    }
+  },
+  "include": ["apps","packages","scripts"]
+}

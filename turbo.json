@@ -1,0 +1,7 @@
+{
+  "tasks": {
+    "build": { "dependsOn": ["^build"], "outputs": ["dist/**", ".vite/**"] },
+    "build:lib": { "dependsOn": ["^build:lib"], "outputs": ["dist/**"] },
+    "dev":   { "cache": false }
+  }
+}

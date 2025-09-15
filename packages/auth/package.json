@@ -1,0 +1,26 @@
+{
+  "name": "@org/auth",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.es.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "import": "./dist/index.es.js", "types": "./dist/index.d.ts" } },
+  "peerDependencies": {
+    "vue": ">=3.5.0",
+    "vue-router": ">=4.4.0",
+    "pinia": ">=3.0.0"
+  },
+  "devDependencies": {
+    "vite": "workspace:*",
+    "@vitejs/plugin-vue": "workspace:*",
+    "vite-plugin-dts": "workspace:*",
+    "typescript": "workspace:*"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build:lib": "cross-env LIB_BUILD=1 vite build",
+    "preview": "vite preview"
+  }
+}

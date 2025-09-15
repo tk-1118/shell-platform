@@ -1,0 +1,42 @@
+{
+  "name": "@org/shell-platform",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "sync:versions": "node ./scripts/sync-root-overrides.js",
+    "check:deps": "node ./scripts/check-banned-deps.js",
+    "verify:element-plus": "node ./scripts/verify-element-plus.js",
+    "verify:theme": "node ./scripts/verify-theme-fixes.js",
+    "verify:system": "node ./scripts/verify-system.js",
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "build:libs": "turbo run build:lib --filter=@org/*",
+    "build:apps": "turbo run build --filter=apps/*",
+    "prebuild": "pnpm run check:deps"
+  },
+  "devDependencies": {
+    "@types/node": "^24.4.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "cross-env": "^10.0.0",
+    "glob": "^11.0.3",
+    "ts-node": "^10.9.2",
+    "turbo": "^2.5.6",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5",
+    "vite-plugin-dts": "^4.5.4"
+  },
+  "pnpm": {
+    "overrides": {
+      "vue": "^3.5.21",
+      "vue-router": "^4.5.1",
+      "pinia": "^3.0.3",
+      "element-plus": "^2.11.2",
+      "axios": "^1.12.2",
+      "vite": "^7.1.5",
+      "@vitejs/plugin-vue": "^6.0.1",
+      "vite-plugin-dts": "^4.5.4",
+      "typescript": "^5.9.2",
+      "sass": "^1.92.1"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+/* 引入 Element Plus 主题样式 */
+@import "element-plus/dist/index.css";
+
+/* 后注入主题变量（包含主色与变体），覆盖默认样式 */
+@import "./theme/element-vars.css";
+
+/* UI 组件库样式 */
+.x-button {
+  padding: 8px 16px;
+  border: 1px solid var(--el-border-color);
+  border-radius: 4px;
+  background: var(--el-bg-color);
+  color: var(--el-text-color-primary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.x-button:hover {
+  background: var(--el-fill-color-light);
+}
+
+.x-button.primary {
+  background: var(--el-color-primary);
+  color: white;
+  border-color: var(--el-color-primary);
+}
+
+.x-button.primary:hover {
+  background: var(--el-color-primary-light-3);
+}

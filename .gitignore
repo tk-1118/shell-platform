@@ -1,0 +1,23 @@
+.pnpm-store
+dist
+out
+node_modules
+package-lock.json
+
+#vscode
+.vscode
+
+# Dotenv
+.env
+.env.*
+!.env.*.sample
+
+# Logging
+logs
+*.log
+
+# Vite development
+.vite-port
+
+# Turborepo
+.turbo
